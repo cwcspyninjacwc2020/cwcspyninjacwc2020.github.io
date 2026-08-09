@@ -1,1 +1,1 @@
-# ItzMeNinjaaa.github.io
+# itzmeninjaa.github.io
